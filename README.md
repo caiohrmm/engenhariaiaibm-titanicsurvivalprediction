@@ -1,6 +1,6 @@
-## Titanic Survival Prediction — Projeto Prático (Certificação Engenharia da IA da IBM)
+## Titanic Survival Prediction — Projeto Prático (Certificação Engenharia da IA da IBM - Aprendizado de máquina com Python)
 
-Este repositório contém um projeto prático da minha certificação de Engenharia da IA da IBM. O objetivo é construir e otimizar modelos de classificação para prever a sobrevivência de passageiros do Titanic utilizando o conjunto de dados clássico.
+Este repositório contém um projeto prático da minha certificação de Engenharia da IA da IBM no curso de Aprendizado de máquina com Python. O objetivo é construir e otimizar modelos de classificação para prever a sobrevivência de passageiros do Titanic utilizando o conjunto de dados clássico.
 
 ### Objetivos de aprendizagem
 - **Modelagem com scikit-learn**: construir modelos para um problema de classificação.
